@@ -1,0 +1,6 @@
+№,Вставка,Текст ошибки,Какое ограничение сработало
+1,Книга с существующим ISBN,Violation of UNIQUE KEY constraint 'uq_books_isbn'. Cannot insert duplicate key in object 'catalog.books'.,uq_books_isbn
+2,author_id = 999,"The INSERT statement conflicted with the FOREIGN KEY constraint ""fk_books_author"".",fk_books_author
+3,pages = 0,"The INSERT statement conflicted with the CHECK constraint ""ck_books_pages"".",ck_books_pages
+4,Автор без full_name,"Cannot insert the value NULL into column 'full_name', table 'catalog.authors'; column does not allow nulls.",NOT NULL
+5,due_date < loan_date,"The INSERT statement conflicted with the CHECK constraint ""ck_book_loans_due"".",ck_book_loans_due
